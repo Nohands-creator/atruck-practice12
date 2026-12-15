@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>А-ТРАК - ремонт грузовой техники</title>
+    <meta name="description" >
+    <meta property="og:title" content="А-ТРАК — каталог услуг">
+    <meta property="og:description">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="assets/images/logo.webp">
+    <link rel="stylesheet" href="css/style.min.css">
+    <script src="js/script.min.js" defer></script>
+</head>
+<body>
+    <header id="top">
+        <a href="#" class="logo">
+            <img src="assets/images/logo.webp" alt="А-ТРАК грузовой автосервис">
+        </a>
+
+        <button
+                class="burger-button"
+                type="button"
+                aria-label="Открыть меню"
+                aria-expanded="false"
+                aria-controls="main-nav"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav">
+            <a href="#about-us">О нас</a>
+            <a href="#services">Услуги</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#booking">Запись</a>
+        </nav>
+        <a href="#contacts" class="header-button">Связаться с нами</a>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Ремонт и обслуживание грузовой техники</h1>
+                <p>Технический центр по обслуживанию и ремонту грузовой,
+                    коммунальной, специальной техники, автобусов, прицепов и полуприцепов</p>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/images/service.webp" alt="Ремонт грузовых автомобилей">
+                <img src="assets/images/service1.webp" alt="Ремонт грузовых автомобилей">
+                <img src="assets/images/service2.webp" alt="Ремонт грузовых автомобилей">
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#services" class="button-secondary">Наши услуги</a>
+                <a href="#contacts" class="button-primary">Связаться с нами</a>
+            </div>
+        </section>
+
+        <section id="about-us">
+            <h2>О компании А-ТРАК</h2>
+            <div class="about-us-text">
+                <p>
+                    Высококвалифицированные специалисты А-ТРАК выполняют
+                    ремонт коммерческой техники импортного и отечественного
+                    производства.
+                    Мы выполняем комплексное обслуживание и ремонт грузовой,
+                    коммерческой и специальной техники с использованием
+                    современного диагностического и ремонтного оборудования.
+                </p>
+            </div>
+
+            <ul>
+                <li>Ремонтная зона площадью 2500 м²</li>
+                <li>До 30 единиц техники одновременно</li>
+                <li>Гарантия на выполненные работы</li>
+                <li>Специалисты узкого профиля</li>
+                <li>Современное диагностическое и ремонтное оборудование</li>
+                <li>Обслуживание по требованиям заводов-изготовителей</li>
+            </ul>
+
+            <div class="service-centers">
+                <div class="service-center">
+                    <img loading="lazy" src="assets/images/raritek.webp" alt="Технический центр А-ТРАК в Бронницах">
+                    <p>Технический центр А-ТРАК в Бронницах</p>
+                </div>
+
+                <div class="service-center">
+                    <img loading="lazy" src="assets/images/raritek.webp" alt="Технический центр А-ТРАК в Воскресенске">
+                    <p>Технический центр А-ТРАК в Воскресенске</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="services-header">
+                <h2>Наши услуги</h2>
+                <p>Мы предоставляем широкий спектр услуг по ремонту и обслуживанию грузовой техники</p>
+
+                <div class="services-search">
+                    <input type="search" id="service-search" placeholder="Введите название услуги..." aria-label="Поиск услуги">
+                </div>
+
+                <div class="services-categories" id="services-categories">
+
+                </div>
+
+                <p id="results" aria-live="polite"></p>
+                <div class="services-list" id="services-list">
+                    
+                </div>
+
+                <button id="load-more-btn" type="button">
+                    Показать ещё
+                </button>
+            </div>
+        </section>
+
+        <section class="study-panel" id="selection">
+<h2>Выбранные услуги (<span id="cart-count">0</span>)</h2><p id="cart-empty">Добавьте услуги из каталога.</p><ul id="cart-list"></ul><p>Ориентировочная сумма: <strong id="total">0 ₽</strong></p><a class="button-primary" href="#booking">Перейти к записи</a></section>
+<section class="study-panel" id="price-table"><h2>Таблица услуг</h2><p>Нажмите на кнопку в строке, чтобы добавить услугу.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Таблица услуг"><table><caption>Демонстрационный перечень работ</caption><thead><tr><th colspan="5" scope="colgroup">Каталог технического обслуживания</th></tr><tr><th scope="col">№</th><th scope="col">Услуга</th><th scope="col">Категория</th><th scope="col">Цена, ₽</th><th scope="col">Действие</th></tr></thead><tbody id="price-body"></tbody></table></div></section>
+<section class="study-panel" id="booking"><h2>Запись в автосервис</h2><form id="booking-form" novalidate><div class="form-grid">
+<label>Имя<input name="customer" type="text" required placeholder="Ваше имя" minlength="2"></label>
+<label>Email<input name="email" type="email" required placeholder="name@example.com"></label>
+<label>Телефон<input name="phone" type="tel" required placeholder="+7 900 000-00-00"></label>
+<label>Марка и модель<input name="vehicle" type="text" required placeholder="КАМАЗ 5490"></label>
+<label>Количество автомобилей<input name="quantity" type="number" min="1" max="30" value="1" required></label>
+<label>Техцентр<select name="center" required><option value="">Выберите центр</option><option>Бронницы</option><option>Воскресенск</option></select></label>
+</div><fieldset><legend>Предпочтительный способ связи</legend><label><input type="radio" name="contact" value="phone" checked> Телефон</label><label><input type="radio" name="contact" value="email"> Email</label></fieldset><label>Комментарий<textarea name="comment" placeholder="Опишите неисправность"></textarea></label><label class="check-label"><input type="checkbox" name="consent" required> Подтверждаю, что это учебная форма</label><p id="form-message" role="status" aria-live="polite"></p><button class="action-btn" type="submit" id="submit-btn" disabled>Проверить заявку</button></form></section>
+<section id="contacts">
+            <h2>Наши техцентры</h2>
+            <div class="contacts-time">
+                <p >Режим работы: Пн-Сб: 09:00 – 19:00</p>
+            </div>
+            <div class="contact-cards">
+                <article class="contact-card">
+                    <h3>Бронницы</h3>
+                    <address>
+                        <p>📍Адрес: Московская область, Раменский г.о., с. Ганусово, 1 км. а/д Панино-Малино 9</p>
+                        <p>
+                            📞Телефон:
+                            <a href="tel:+79267338484">+7(926)733-84-84</a>
+                        </p>
+                        <p>📨Почта:
+                            <a href="mailto:info@a-truck.pro">info@a-truck.pro</a>
+                        </p>
+                    </address>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Воскресенск</h3>
+                    <address>
+                        <p>📍Адрес: Московская область, г.о. Воскресенск, д. Степанщино, ул. Центральная 55а</p>
+                        <p>
+                            📞Телефон:
+                            <a href="tel:+79260063636">+7(926)006-36-36</a>
+                        </p>
+                        <p>
+                            📨Почта:
+                            <a href="mailto:info@a-truck.pro">info@a-truck.pro</a>
+                        </p>
+                    </address>
+                </article>
+            </div>
+        </section>
+<section class="study-panel" id="author"><h2>Об авторе проекта</h2><div class="author-avatar" aria-label="Инициалы автора">ДБ</div><p>Безрук Дарья Борисовна · БПИ-24-РП-1</p><p>Москва · Прикладная информатика</p><p>Интересы: веб-разработка, backend и интеграция ИИ.</p><p>Учебная версия сайта A-TRUCK. Практика №12.</p></section>
+    </main>
+    <footer>
+        <p class="footer-title">ООО А-ТРАК</p>
+        <p>Учебная версия — заявки не отправляются.</p>
+        
+        <div class="footer-links">
+            <a href="#top">Наверх</a>
+        </div>
+        <p>© 2026 ООО «А-ТРАК»</p>
+    </footer>
+</body>
+</html>
